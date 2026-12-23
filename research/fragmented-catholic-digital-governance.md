@@ -223,7 +223,7 @@ solidarity layer that makes local authority coherent at scale.
 ## What a Shared Reference Standard Provides
 
 > **A note on "canonical."** In canon law, _canonical_ refers to the Church's own law and authority. In data and software, a _canonical_ identifier is simply the reference form
-> that other representations map to. The CDCF is a civil nonprofit (a 501(c)(3) corporation); its standards are voluntary reference standards, and they carry no canonical force.
+> that other representations map to. The CDCF is a civil nonprofit corporation; its standards are voluntary reference standards, and they carry no canonical force.
 > Ecclesial guidance to the Foundation comes from its Ecclesial Advisory Council, which is non-binding (bylaws Art. VI), and final ecclesial authority remains with the Church.
 > Where this memo speaks of canonical authority, obligations, or instruments, it means canon law; where it speaks of canonical identifiers, it means reference identifiers.
 

@@ -97,3 +97,5 @@ with the Church (bylaws Art. VI).
 status. Where a standard represents realities that canon law or the liturgical books govern, such as dioceses or liturgical celebrations, it follows the Church's determinations and
 does not make them; for standards touching on doctrine, liturgy, or canonical structure, the appropriate ecclesial authority is consulted before final approval, as described in the
 [standards committee process](./committees.md).
+
+Each data repository should state this sense in its README and in its registry metadata, so that it travels with the data.

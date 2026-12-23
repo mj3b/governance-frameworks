@@ -141,6 +141,8 @@ A mature governance-as-code architecture for Catholic technology deployment oper
 | **Governance Platform** | Schema library: version-controlled policy specifications, risk classification logic, shared Catholic governance baseline, CDCF standards conformance schemas. Where Catholic moral theology and canonical requirements are encoded as machine-readable criteria. | Diocesan IT offices and governance leads | Stewards the shared baseline      |
 | **Application**         | Institutional-facing tools: onboarding workflows, risk dashboards, standards compliance reports, audit artifacts for diocesan leadership and external regulators.                                                                                                | Parish and school administrators         | Provides templates and tooling    |
 
+Each encoded requirement cites the canon, document or determination it implements, and is labeled as the CDCF's reference encoding, open to correction by the competent authority.
+
 These three layers correspond directly to the three levels of institutional capacity Catholic organizations actually have. A small parish or school operates primarily at the
 application layer, using governance tools without needing to understand the infrastructure underneath. A diocesan IT office operates at the governance platform layer, adopting and
 extending the shared schemas for local context. A large Catholic health system or university operates at the infrastructure layer, embedding governance gates into its own CI/CD
@@ -198,7 +200,7 @@ deployment governance in high-risk AI categories.[^10] Catholic healthcare, educ
 | EU AI Act GPAI obligations | European Union    | All three gaps present at scale                        |
 
 An AI-specific governance-as-code implementation encodes the AI domain extensions from the CDCF Vetting Criteria — training data disclosure, subgroup performance analysis,
-canonical boundary conditions — as machine-enforceable schemas within the shared baseline. This distinct from using AI to govern AI: the gate logic remains deterministic,
+canonical boundary conditions — as machine-enforceable schemas within the shared baseline. This is distinct from using AI to govern AI: the gate logic remains deterministic,
 and an AI-governed pipeline would require governance of its own, creating a regress that deterministic schema enforcement avoids.
 
 ---
