@@ -211,7 +211,7 @@ These criteria represent the incubation and graduation layer of a broader govern
 
 **[Governance-as-Code for Catholic AI Agent Deployment](./governance-as-code-catholic-ai.md)** sorts ten diocesan AI rules by what software can enforce, what a record can prove and what only a person can keep. It proposes encoding what can be checked, recording what was decided and leaving judgment with a named person. The memo's March 2026 version informed Criterion 6's governance specification requirement. It was revised on December 22, 2026.
 
-**[Trusted Synthetic Data for Ministry-Scale AI](./trusted-synthetic-data-ministry-ai.md)** addresses the data infrastructure that would enable AI development across Catholic health, education, social services, and parish life without exposing personal data. This research grounds Criterion 7's extended data stewardship requirements and anticipates the data governance obligations accompanying more sophisticated Catholic AI development.
+**[Trusted Synthetic Data for Ministry-Scale AI](./trusted-synthetic-data-ministry-ai.md)** examines what synthetic data can promise when it is made from the records of Catholic institutions. It finds that such files can still reveal unusual people and are least accurate about rare cases, and it proposes a one-page statement to accompany any synthetic file. The memo's March 2026 version informed Criterion 7's data stewardship requirements. It was revised on December 22, 2026.
 
 ---
 
