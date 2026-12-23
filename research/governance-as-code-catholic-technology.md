@@ -95,7 +95,8 @@ conformance to CDCF calendar identifiers as part of every build. The governance 
 
 The _Rome Call for AI Ethics_ demands that principles and values be instilled into a framework that "acts as a point of reference for digital ethics, guiding our actions and
 promoting the use of technology to benefit humanity."[^5] The governance platform layer of this architecture directly answers that call, creating a shared, tangible reference point
-for digital ethics that is enforceable across Catholic institutional boundaries rather than aspirational.
+promoting the use of technology to benefit humanity and the environment."[^5] The governance platform layer of this architecture directly answers that call, creating a shared,
+tangible reference point for digital ethics that is enforceable across Catholic institutional boundaries rather than aspirational.
 
 ---
 
