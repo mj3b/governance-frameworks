@@ -281,6 +281,11 @@ manifesto describes a "builder commons" dedicated to aggregating, vetting, and c
 directly onto that charter — with the CDCF's role escalating from standard-setting for sensitive data, through interoperability standards for local data, to operational data
 stewardship for the shared patrimony of the universal Church.
 
+The same charter sets the terms for that stewardship. It charges the CDCF to collaborate with "the Holy See, Vatican Dicasteries, Bishops' Conferences, dioceses, and other
+ecclesial institutions" in the organization, structuring, preservation, and ethical use of ecclesiastical data, and with Catholic universities, ecclesiastical faculties, and
+learned societies in the disciplines that study it. Tier 3 data is the Church's own: the CDCF serves it in collaboration with the institutions that govern it and the scholars who
+know it, not in their place.
+
 | Data Tier                                | CDCF Role                                                                                                                                        |
 | :--------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Tier 1: Sensitive institutional data** | Defines validation standards and certification criteria for synthetic data generation. Sets fidelity and privacy thresholds. Does not hold data. |

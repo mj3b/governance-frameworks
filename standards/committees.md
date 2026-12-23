@@ -33,9 +33,13 @@ The rigour and accuracy of CDCF standards requires the contribution of scholars 
 - **Sacred Scripture** and biblical studies
 - **Ecclesiology** and **Canon Law**
 - **Liturgy** and sacramental theology
+- **Moral theology** and social doctrine
+- **Philosophy**
 - **Church history** and hagiography
 
-Catholic universities are natural homes for this expertise and are encouraged to participate through their theology, philosophy, and canon law faculties.
+Catholic universities and ecclesiastical faculties are natural homes for this expertise and are encouraged to participate through their theology, philosophy, and canon law
+faculties (bylaws Art. I §2, purpose 3). Catholic associations and learned societies in these disciplines are also invited to propose members, bringing together scholars, teachers,
+pastors, clergy, religious, and lay professionals (purpose 4).
 
 ### 3. Catholic universities with computer science departments
 
