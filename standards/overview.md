@@ -33,17 +33,19 @@ theological, and historical resources" (Art. I §2, purpose 2). Each of the prop
 | Theological                 | Magisterial documents (CMDDR)                                                        |
 | Historical                  | Roman Pontiffs, Roman Martyrology entries                                            |
 
-The CDCF does not define these realities; the Church does. A standard is therefore developed _with_ the institutions that are authoritative for its domain, not on their behalf.
-Its scholarly rigour comes from the two other partners the bylaws name: Catholic universities and ecclesiastical faculties (purpose 3), and Catholic associations and learned
-societies (purpose 4). [Standards committees](./committees.md#composition) bring all three together with the practitioners who implement the standards.
+The CDCF does not define these realities; the Church does. A standard is therefore developed _with_ the institutions that are authoritative for its domain, not on their behalf. Its
+scholarly rigour comes from the two other partners the bylaws name: Catholic universities and ecclesiastical faculties (purpose 3), and Catholic associations and learned societies
+(purpose 4). The [Catholic Engineering Task Force](./committees.md) (CETF), formed through those academic partnerships, brings all three together with the practitioners who
+implement the standards.
 
 ---
 
 ## Proposed standards
 
 The CDCF has begun proposing standards in areas where the need for interoperability is most immediate. The following are **initial proposals** — preliminary work intended to seed
-the conversation and provide a starting point. Each proposal will require the formation of a dedicated [standards committee](./committees.md) to review, refine, and formally
-develop the standard through the full committee process.
+the conversation and provide a starting point. Each proposal is reviewed and refined by a working group of the [Catholic Engineering Task Force](./committees.md) (CETF). Once the
+Board has expressly authorized it (bylaws Art. V §2), the CETF may approve releases. Until then, its approvals are recommendations to the Board. Data repositories and standards
+follow this CETF process, not the project lifecycle and vetting criteria.
 
 | Standard                                                        | Repository                                                  | Status   | Description                                                                                                                                                                                                                                     |
 | :-------------------------------------------------------------- | :---------------------------------------------------------- | :------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -51,8 +53,9 @@ develop the standard through the full committee process.
 | **CRMETDR** — Common Roman Missal Editio Typica Data Repository | [CatholicOS/crmetdr](https://github.com/CatholicOS/crmetdr) | Proposed | Canonical identifiers for every published edition of the Latin Roman Missal, from the first _Missale Romanum_ of 1474 through the 2008 reimpressio emendata, including a scheme for identifying vernacular translations.                        |
 | **CLEDR** — Common Liturgical Events Data Repository            | [CatholicOS/cledr](https://github.com/CatholicOS/cledr)     | Proposed | Canonical identifiers for liturgical celebrations (solemnities, feasts, memorials, etc.) in the Temporale and Sanctorale cycles, with cross-mappings to existing implementations (LitCal API, RomCal, ePrex).                                   |
 
-> **Note:** These repositories represent proposed work, not completed standards. No standards committee has yet been formed for any of these proposals. The repositories serve as a
-> starting point for discussion and as an invitation for the Catholic community to participate in their development through the formal committee process.
+> **Note:** These repositories represent proposed work, not completed standards. No CETF working group has yet been formally constituted for any of them, and their identifiers
+> remain drafts until a release is approved. The repositories serve as a starting point for discussion and as an invitation for the Catholic community to participate in their
+> development through the CETF.
 
 ---
 
@@ -70,7 +73,7 @@ The scope of standardisation needed is vast. The following are areas where the C
 - **Liturgical texts and translations.** Standardised representations of approved liturgical texts across languages and rites.
 - **Canonical structures.** Standardised identifiers for parishes, religious institutes, ecclesial movements, and other canonical entities.
 
-Each of these areas will require its own standards committee with appropriate domain expertise. The list above is illustrative, not exhaustive — the Catholic community is invited
+Each of these areas will require its own CETF working group with appropriate domain expertise. The list above is illustrative, not exhaustive — the Catholic community is invited
 to propose additional areas where standardisation would serve the common good.
 
 ---
@@ -96,6 +99,6 @@ with the Church (bylaws Art. VI).
 "Canonical" in a _canonical identifier_ carries its data and software sense: the reference form of an identifier that other representations map to. It is not a claim of canon-law
 status. Where a standard represents realities that canon law or the liturgical books govern, such as dioceses or liturgical celebrations, it follows the Church's determinations and
 does not make them; for standards touching on doctrine, liturgy, or canonical structure, the appropriate ecclesial authority is consulted before final approval, as described in the
-[standards committee process](./committees.md).
+[CETF working process](./committees.md#working-process).
 
 Each data repository should state this sense in its README and in its registry metadata, so that it travels with the data.

@@ -17,7 +17,7 @@ DOCS=(
   "research/governance-as-code-catholic-technology.md|governance-as-code-catholic-technology|Governance-as-Code for Catholic Technology"
   "research/trusted-data-infrastructure-catholic-ministry.md|trusted-data-infrastructure-catholic-ministry|Trusted Data Infrastructure for Catholic Ministry"
   "standards/overview.md|standards-overview|CDCF Standards Overview"
-  "standards/committees.md|standards-committees|CDCF Standards Committees"
+  "standards/committees.md|standards-committees|Catholic Engineering Task Force (CETF)"
 )
 
 # Build navigation HTML

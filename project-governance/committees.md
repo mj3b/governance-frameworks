@@ -14,7 +14,8 @@ The highest level of oversight for the Catholic Digital Commons Foundation.
 
 ## 2. Technical and Canonical Standards Committee (TCSC)
 
-A central body responsible for defining and maintaining the CDCF Project Vetting Criteria and related technical standards.
+A central body responsible for defining and maintaining the CDCF Project Vetting Criteria. It reviews projects; data repositories and technical standards are curated separately,
+by the [Catholic Engineering Task Force](../standards/committees.md) (CETF).
 
 - **Composition:** Experts in Catholic theology, canon law, technology, and governance.
 - **Responsibility:** Reviewing project proposals and evaluating incubating projects against the Gate 1 and Gate 2 criteria.
@@ -48,14 +49,16 @@ Three of the Foundation's five chartered purposes (bylaws Art. I §2) are collab
 
 Partners are not a governance tier: they do not review or approve projects through this structure. They take part in the CDCF's work in three main ways:
 
-- **Standards.** Each [standards committee](../standards/committees.md#composition), once formed, includes representatives of the Church institutions authoritative for its
-  domain and academic experts, and learned societies are invited to propose members, so that standards for ecclesiastical data are developed with those who govern and study it.
+- **Data repositories and standards.** The [Catholic Engineering Task Force](../standards/committees.md) (CETF) is formed through these partnerships. Each CETF working group
+  includes representatives of the Church institutions authoritative for its domain and academic experts, and learned societies are invited to propose members, so that
+  ecclesiastical data is curated with those who govern and study it.
 - **Projects.** Partners may propose, sponsor, or contribute to CDCF projects, and their scholars may serve as reviewers or advisors where their expertise is needed.
 - **Recognition.** Partners may be recognized as Affiliates of the Foundation (bylaws Art. III §2).
 
 Where a partner contributes ecclesiastical data, the terms of its use, including whether it may be used to train or adapt AI models or be machine-translated, are agreed with the
 partner and recorded.
 
-The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties, and
-scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). In every
-collaboration, the Board must ensure that the partners' autonomy and authority are respected (Art. IV §3).
+The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties,
+and scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). It may help
+the CETF recruit members, but the CETF is a separate body and reports directly to the Board. In every collaboration, the Board must ensure that the partners' autonomy and
+authority are respected (Art. IV §3).

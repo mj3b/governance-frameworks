@@ -62,3 +62,10 @@ A project that is no longer actively maintained or that has been superseded by o
 
 - **Process:** Initiated by the PMC or the CDCF board when a project is no longer viable or aligned with current needs.
 - **Status:** The project remains available for historical reference but is no longer officially supported or endorsed for new deployments.
+
+---
+
+## Data repositories and technical standards
+
+This lifecycle applies to projects. CDCF data repositories and technical standards follow a separate process, curated by the
+[Catholic Engineering Task Force](../standards/committees.md) (CETF). Software that implements or serves them is a project and follows this lifecycle.

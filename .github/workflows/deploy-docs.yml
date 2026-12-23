@@ -112,7 +112,7 @@ jobs:
             ["project-governance/project-vetting-criteria"]="CDCF Project Vetting Criteria"
             ["project-governance/committees"]="CDCF Governance Bodies"
             ["standards/overview"]="CDCF Standards: Overview"
-            ["standards/committees"]="CDCF Standards Committees"
+            ["standards/committees"]="Catholic Engineering Task Force (CETF)"
           )
 
           # Parent page slugs for each section

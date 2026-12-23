@@ -8,6 +8,10 @@ This document provides a shared vocabulary for the Catholic Digital Commons Foun
 
 - **CDCF Board:** The primary governing body of the Foundation.
 - **TCSC (Technical and Canonical Standards Committee):** The expert body that maintains vetting criteria and reviews project alignment.
+- **CETF (Catholic Engineering Task Force):** The body that curates the CDCF's data repositories and technical standards, through a working group for each one. It recruits
+  members through the CDCF's partnerships with Catholic universities, ecclesiastical faculties, and learned societies, and reports directly to the Board. Once the Board has
+  expressly authorized it (bylaws Art. V §2), the CETF may approve releases. Until then, its approvals are recommendations to the Board. Data repositories and standards are not
+  reviewed as projects.
 - **Maintainer:** An individual with write access to a project's repository and responsibility for its technical and mission-aligned growth.
 - **Contributor:** Anyone who provides input, code, or documentation to a CDCF project.
 - **Affiliate:** An individual, organization, or ecclesial entity that the Foundation recognizes as contributing to its mission (bylaws Art. III §2). Affiliates have no voting

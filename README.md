@@ -43,8 +43,8 @@ collaboration with the Church's own institutions, its universities and faculties
 | :-- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | **Digital infrastructure for the Church:** open-source software, data repositories, technical standards, and digital platforms                                  | [Project governance](./project-governance/) and [standards](./standards/overview.md)                                                                                                                                                                                                                 |
 | 2   | **Ecclesial collaboration:** with the Holy See, Vatican Dicasteries, Bishops' Conferences, dioceses, and other ecclesial institutions on ecclesiastical data    | [Standards](./standards/overview.md#standards-as-ecclesial-and-academic-collaboration), developed with the institutions authoritative for each domain                                                                                                                                                |
-| 3   | **Academic collaboration:** with Catholic universities and ecclesiastical faculties                                                                             | [Standards committees](./standards/committees.md#composition) and [partnerships](./project-governance/committees.md#5-partnerships)                                                                                                                                                                  |
-| 4   | **Scholarly and professional associations:** with Catholic associations and learned societies, for exchange between theology, pastoral practice, and technology | [Standards committees](./standards/committees.md#composition) and [partnerships](./project-governance/committees.md#5-partnerships)                                                                                                                                                                  |
+| 3   | **Academic collaboration:** with Catholic universities and ecclesiastical faculties                                                                             | [CETF](./standards/committees.md) and [partnerships](./project-governance/committees.md#5-partnerships)                                                                                                                                                                                              |
+| 4   | **Scholarly and professional associations:** with Catholic associations and learned societies, for exchange between theology, pastoral practice, and technology | [CETF](./standards/committees.md) and [partnerships](./project-governance/committees.md#5-partnerships)                                                                                                                                                                                              |
 | 5   | **Ethical technology and AI**, in accordance with Catholic social teaching                                                                                      | [Project vetting criteria](./project-governance/project-vetting-criteria.md), including its AI domain extensions, for submitted projects. The Foundation's own AI initiatives (Art. V §1) have no governing document yet: see [#88](https://github.com/CatholicOS/foundation-docs/issues/88), Gap 3. |
 
 ---
@@ -90,16 +90,17 @@ Every project proposed to the CDCF passes through two gates. Between and around 
 
 ### Standards
 
-Shared standards enable Catholic software projects to be interoperable and rooted in Catholic tradition. Standards committees — composed of ecclesial authorities, academic
-experts from Catholic universities, ecclesiastical faculties and learned societies, Catholic university CS departments, and practitioners — define canonical identifiers and data
-representations for the realities of Catholic life.
+Shared standards enable Catholic software projects to be interoperable and rooted in Catholic tradition. The Catholic Engineering Task Force (CETF) — formed through the CDCF's
+partnerships with Catholic universities, ecclesiastical faculties and learned societies, with ecclesial authorities, CS departments, and practitioners in its working groups —
+curates the data repositories and standards that define canonical identifiers and data representations for the realities of Catholic life. These follow the CETF's own process, not
+project review.
 
 | Document                                   | Type       | Description                                                                                              |
 | :----------------------------------------- | :--------- | :------------------------------------------------------------------------------------------------------- |
 | [overview.md](./standards/overview.md)     | **Policy** | Why standards matter, current and future standards, and the relationship between standards and projects. |
-| [committees.md](./standards/committees.md) | Procedure  | Composition, formation, working process, and governance principles for standards committees.             |
+| [committees.md](./standards/committees.md) | Procedure  | The Catholic Engineering Task Force: composition, working groups, process, and governance principles.    |
 
-#### Proposed standards (committees to be formed)
+#### Proposed standards (drafts pending CETF approval)
 
 | Standard    | Repository                                                  | Domain                                            |
 | :---------- | :---------------------------------------------------------- | :------------------------------------------------ |
