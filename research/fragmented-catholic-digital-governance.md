@@ -82,6 +82,13 @@ exists to prevent.
 build on each other's governance work, because the regulatory and canonical regimes they operate under are incompatible. An AI intake screening tool that passes muster in one
 diocese may be blocked in a neighboring one under criteria that were never designed to be interoperable.
 
+**Catholic institutions as builders.** The examples above cast Catholic institutions as buyers and evaluators of tools that others build, and much of the deployment pressure does
+come from commercial vendors. But Catholic institutions and the developers who serve them also build — liturgical calendars, identity systems, workflow engines, and, increasingly,
+AI tools of their own. The CDCF manifesto describes these as "tools built in the quiet of parish life … awaiting the nurture of a supportive community."[^13] Fragmentation costs
+builders as much as buyers: a tool built well for one diocese cannot simply be adopted by the next, so each institution rebuilds what another has already made. Shared standards
+and shared vetting change that. They let a tool built for one institution be generalized, reviewed once, and adopted by many — local ingenuity becoming, in the manifesto's
+words, "a global resource." Catholic institutions can and should build digital tools, including AI, and not only evaluate what vendors offer.
+
 ### Shared Digital Infrastructure
 
 The same pattern of fragmentation is visible — and in some cases far more entrenched — in the digital representation of realities that belong to the universal Church.
@@ -303,8 +310,10 @@ and interoperability of the digital infrastructure those tools operate on.
     https://www.usccb.org/resources/joint-letter-artificial-intelligence-principles-and-priorities.
 
 [^12]:
-    Pope Leo XIV, "Message to Participants in the Builders AI Forum 2025," Vatican City, November 3, 2025,
-    https://www.vatican.va/content/leo-xiv/en/messages/pont-messages/2025/documents/20251103-messaggio-builders-aiforum.html.
+    Pope Leo XIV, "Address to Participants in the Conference 'Artificial Intelligence and Care of Our Common Home'," Vatican City, December 5, 2025,
+    https://www.vatican.va/content/leo-xiv/en/speeches/2025/december/documents/20251205-conferenza.html.
+
+[^13]: Catholic Digital Commons Foundation, _Manifesto_, "The Builder's Mandate: Vetting and Communalizing," https://catholicdigitalcommons.org/about/manifesto.
 
 [^14]:
     Pontifical Academy for Life, Microsoft, IBM, FAO, and Italian Ministry of Innovation, _Rome Call for AI Ethics_, Rome, February 28, 2020,

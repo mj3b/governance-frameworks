@@ -261,6 +261,9 @@ Three concrete actions follow from this research for Catholic institutions at an
 3. **Evaluate technology projects for schema compatibility:** does the project's architecture support governance gate integration and standards validation, or does it require
    overriding governance controls to function?
 
+The flow is not only downward. An institution that writes a rigorous specification, or extends the shared baseline for a local need, has produced something other institutions can
+use. Contributing those specifications and extensions back to the commons is how the shared baseline grows from real practice rather than from the CDCF alone.
+
 ---
 
 ## Relationship to the CDCF
