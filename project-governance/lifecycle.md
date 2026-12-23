@@ -20,8 +20,8 @@ reached; at every stage the CDCF also works with the project to help it reach th
   for independent deployment, configuration for local needs, conformance to shared standards. When a project is built around sensitive data from a local institution, the generalized project must not contain such sensitive data; in the case of training AI models on an institution's data, refer to the research memo [Synthetic Data for AI Development].
 
 The commons works in both directions. Institutions draw on shared tools and standards, and they also contribute back: their own tools proposed as projects, local adaptations
-(such as proper calendars or local schemas), improvements, and the experience of deploying CDCF projects in practice. A tool that serves one diocese well can, through the
-commons, serve many.
+(such as proper calendars or local schemas), improvements, and the experience of deploying CDCF projects in practice, including incidents and near misses. A tool that serves one
+diocese well can, through the commons, serve many.
 
 ---
 
