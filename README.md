@@ -46,7 +46,7 @@ A project satisfying Gate 1 in full enters incubation. Graduation requires that 
 | Document | Type | Description |
 |:---|:---|:---|
 | [ai-vetting-criteria.md](./ai-governance/ai-vetting-criteria.md) | **Policy** | Operational vetting criteria for AI tools submitted to the CDCF. Two evaluation gates, eight criteria. The primary policy document. |
-| [fragmented-catholic-ai-governance.md](./ai-governance/fragmented-catholic-ai-governance.md) | Research memo | Why shared AI governance standards are urgent: three dioceses building in isolation, an accelerating fragmentation curve, and what a shared canonical baseline resolves. |
+| [fragmented-catholic-ai-governance.md](./ai-governance/fragmented-catholic-ai-governance.md) | Research memo | What the AI rules of ten U.S. dioceses share, where they conflict, and why a shared record of tool evaluations is the missing layer. Revised December 22, 2026. |
 | [governance-as-code-catholic-ai.md](./ai-governance/governance-as-code-catholic-ai.md) | Research memo | Machine-enforceable deployment governance: turning policy documents into version-controlled schemas wired into deployment pipelines as hard gates. |
 | [trusted-synthetic-data-ministry-ai.md](./ai-governance/trusted-synthetic-data-ministry-ai.md) | Research memo | Synthetic data infrastructure for ministry-scale AI development across Catholic healthcare, education, and social services. |
 
