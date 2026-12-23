@@ -56,7 +56,7 @@ for entry in "${DOCS[@]}"; do
   echo "$NAV" > "$TEMP"
   cat "$src" >> "$TEMP"
 
-  LINK_MODE=html pandoc "$TEMP" \
+  LINK_MODE=html LINK_SECTION="$(dirname "$src")" pandoc "$TEMP" \
     --standalone --embed-resources \
     --lua-filter=scripts/fix-internal-links.lua \
     --css scripts/docs-print.css \

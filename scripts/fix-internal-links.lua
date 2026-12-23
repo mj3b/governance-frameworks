@@ -47,8 +47,10 @@ function Link(el)
   -- Strip .md extension
   base = base:gsub('%.md$', '')
 
-  -- Prefix standards docs to avoid slug collisions
-  if dir == 'standards' then
+  -- Prefix standards docs to avoid slug collisions. A same-directory link
+  -- (e.g. ./committees.md from standards/overview.md) has no dir of its own,
+  -- so fall back to the section of the document being converted.
+  if (dir or current_section) == 'standards' then
     base = 'standards-' .. base
   end
 

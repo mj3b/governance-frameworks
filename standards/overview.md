@@ -19,6 +19,26 @@ a national directory uses another. The Roman Missal editions are referenced diff
 
 ---
 
+## Standards as ecclesial and academic collaboration
+
+Standards are where the CDCF's work on ecclesiastical data happens. The bylaws charge the Foundation to collaborate with the Holy See, Vatican Dicasteries, Bishops' Conferences,
+dioceses, and other ecclesial institutions in the organization, structuring, preservation, and ethical use of ecclesiastical data, "including liturgical, scriptural, canonical,
+theological, and historical resources" (Art. I §2, purpose 2). Each of the proposed and anticipated standards below encodes one of these kinds of resource:
+
+| Kind of ecclesiastical data | Proposed or anticipated standards                                                    |
+| :-------------------------- | :----------------------------------------------------------------------------------- |
+| Liturgical                  | Liturgical events (CLEDR), Roman Missal editions (CRMETDR), liturgical texts         |
+| Scriptural                  | Catholic Bible editions                                                              |
+| Canonical                   | Dioceses and eparchies, parishes, religious institutes, and other canonical entities |
+| Theological                 | Magisterial documents (CMDDR)                                                        |
+| Historical                  | Roman Pontiffs, Roman Martyrology entries                                            |
+
+The CDCF does not define these realities; the Church does. A standard is therefore developed _with_ the institutions that are authoritative for its domain, not on their behalf.
+Its scholarly rigour comes from the two other partners the bylaws name: Catholic universities and ecclesiastical faculties (purpose 3), and Catholic associations and learned
+societies (purpose 4). [Standards committees](./committees.md#composition) bring all three together with the practitioners who implement the standards.
+
+---
+
 ## Proposed standards
 
 The CDCF has begun proposing standards in areas where the need for interoperability is most immediate. The following are **initial proposals** — preliminary work intended to seed

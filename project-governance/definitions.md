@@ -10,7 +10,24 @@ This document provides a shared vocabulary for the Catholic Digital Commons Foun
 - **TCSC (Technical and Canonical Standards Committee):** The expert body that maintains vetting criteria and reviews project alignment.
 - **Maintainer:** An individual with write access to a project's repository and responsibility for its technical and mission-aligned growth.
 - **Contributor:** Anyone who provides input, code, or documentation to a CDCF project.
-- **Member:** An institution (diocese, school, health system) that formally supports the CDCF.
+- **Affiliate:** An individual, organization, or ecclesial entity that the Foundation recognizes as contributing to its mission (bylaws Art. III §2). Affiliates have no voting
+  rights. Dioceses, schools, health systems, and the partners defined below may all be Affiliates.
+- **Member:** The Foundation has no members with voting rights unless the Board creates a voting membership (bylaws Art. III §1). Institutions that support the CDCF may be
+  recognized as Affiliates; they are not members.
+
+## Partners and Collaboration
+
+The bylaws (Art. I §2) name three kinds of partner alongside the Foundation's work on digital infrastructure. The Board must ensure that these collaborations respect the partners'
+autonomy and authority (Art. IV §3).
+
+- **Ecclesiastical data:** The Church's liturgical, scriptural, canonical, theological, and historical resources.
+- **Ecclesial partner:** The Holy See, a Vatican Dicastery, a Bishops' Conference, a diocese, or another ecclesial institution (such as a religious institute) that collaborates
+  with the CDCF in the organization, structuring, preservation, and ethical use of ecclesiastical data.
+- **Academic partner:** A Catholic university or ecclesiastical faculty that collaborates with the CDCF, particularly through departments or institutes in liturgy and sacramental
+  theology, Sacred Scripture, canon law, moral theology and social doctrine, philosophy, or computer science, artificial intelligence, and data science. Collaboration may include
+  research coordination, data standards, academic advisory roles, joint initiatives, and educational programming.
+- **Learned society:** A Catholic association or learned society of scholars, teachers, pastors, clergy, religious, and lay professionals in those same disciplines, with which
+  the CDCF collaborates to foster interdisciplinary exchange between theology, pastoral practice, and technology.
 
 ## Project Stages
 

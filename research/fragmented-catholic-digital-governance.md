@@ -257,8 +257,9 @@ council, episcopal decree, educator working group, or other.
 **The [CDCF Standards program](../standards/overview.md)** represents the operational response to digital infrastructure fragmentation. By establishing shared, canonical
 identifiers and data representations for the entities and realities of Catholic life — beginning with liturgical celebrations, Magisterial documents, and Roman Missal editions —
 the standards program provides the solidarity layer that allows independent software projects to interoperate. Standards committees, composed of ecclesial authorities, academic
-experts, Catholic university computer science departments, and practitioners, ensure that the digital representations faithfully reflect the Church's own understanding of its
-structures, rites, and traditions.
+experts from Catholic universities, ecclesiastical faculties and learned societies, Catholic university computer science departments, and practitioners, ensure that the digital
+representations faithfully reflect the Church's own understanding of its structures, rites, and traditions. This is the ecclesial and academic collaboration the CDCF's bylaws
+call for: the Church's institutions, its faculties, and its learned societies take part in shaping the shared infrastructure rather than receiving it.
 
 Together, the vetting criteria and the standards program address the two dimensions of fragmentation documented in this memo: governance of the tools Catholic institutions deploy,
 and interoperability of the digital infrastructure those tools operate on.
