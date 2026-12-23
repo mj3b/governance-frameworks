@@ -24,6 +24,11 @@ A working repository for governance documentation supporting the **Catholic Digi
 This repository holds the policy frameworks, evaluation criteria, and research documentation that inform how the CDCF reviews, incubates, and graduates technology projects. It is
 modeled on established foundation governance (such as the Apache Software Foundation) but is uniquely grounded in Catholic Social Teaching and Canon Law.
 
+The CDCF is a [builder commons](https://catholicdigitalcommons.org/about/manifesto): its mission is to "aggregate, vet, and communalize" the tools that developers and institutions
+across the Church have already built. Review is one part of that work. The criteria describe what a project needs to serve the Church at scale, and the CDCF's part is to help
+projects get there — through peer review, shared documentation, and mentoring — so that, in the manifesto's words, "local ingenuity becomes a global resource." The
+[project lifecycle](./project-governance/lifecycle.md#how-the-cdcf-supports-projects) describes that support stage by stage.
+
 The documentation is organized into a unified project governance framework (with domain-specific extensions for AI integrated inline), supplementary research memos, and standards
 for canonical data interoperability.
 
@@ -48,7 +53,7 @@ collaboration with the Church's own institutions, its universities and faculties
 
 ### Project Governance
 
-The core frameworks for any project seeking CDCF endorsement.
+The core frameworks for projects joining the CDCF commons: what they need to meet, and how the CDCF helps them meet it.
 
 | Document                                                                        | Type       | Description                                                                                    |
 | :------------------------------------------------------------------------------ | :--------- | :--------------------------------------------------------------------------------------------- |
@@ -74,7 +79,7 @@ Supplementary research memos informing the design of the vetting criteria.
 
 ## The Two-Gate Framework
 
-Every technology project submitted to the CDCF passes through two evaluation gates.
+Every project proposed to the CDCF passes through two gates. Between and around them, the CDCF works with the project team to meet the criteria.
 
 | Gate       | Stage                       | What It Evaluates                                                                                                                               |
 | :--------- | :-------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -112,7 +117,7 @@ representations for the realities of Catholic life.
 | _Joint Letter on Artificial Intelligence: Principles and Priorities_                               | United States Conference of Catholic Bishops                                    | June 2025     |
 | Address on AI and Care for Our Common Home                                                         | Pope Leo XIV                                                                    | December 2025 |
 | Address to the Builders AI Forum                                                                   | Pope Leo XIV                                                                    | November 2025 |
-| _Rome Call for AI Ethics_                                                                          | Pontifical Academy of Life                                                      | 2020          |
+| _Rome Call for AI Ethics_                                                                          | Pontifical Academy for Life                                                     | 2020          |
 | _Mensuram Bonam: Faith-Based Measures for Catholic Investors_                                      | Pontifical Academy of Social Sciences                                           | 2022          |
 | Statement on the EU Artificial Intelligence Act                                                    | COMECE                                                                          | 2024          |
 | _Inteligencia Artificial: Una mirada pastoral desde América Latina y el Caribe_                    | CELAM                                                                           | May 2025      |

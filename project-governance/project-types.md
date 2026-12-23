@@ -19,11 +19,20 @@ Foundation Projects are technology initiatives that have been formally submitted
   stewardship, continuity, and protection of the project on behalf of the Catholic community it serves.
 - **Hosting and distribution.** Foundation Projects are hosted under the CDCF's organisational infrastructure (e.g., [github.com/CatholicOS](https://github.com/CatholicOS)) and are
   distributed and endorsed by the Foundation.
-- **Ecclesial governance.** The CDCF is not a top-down bureaucracy, but neither is it an independent democratic body. The Foundation is participated and governed by Church
-  institutions themselves — dioceses, episcopal conferences, and bodies of the Holy See — and operates in filial submission to the Church hierarchy. This means that governance is
-  collaborative and community-engaged, while remaining firmly rooted in ecclesial authority and communion. Project Management Committees (PMCs) and the broader contributor
-  community participate actively in the stewardship of Foundation Projects, but always within the framework of the Church's teaching authority and institutional structures, and in
-  accordance with the principle of subsidiarity.
+- **Ecclesial governance.** The Foundation's relationship to Church authority depends on what is being governed:
+  - **Catholic data under ecclesial jurisdiction.** Liturgical, canonical, scriptural, theological, and historical data, such as liturgical calendars, canonical records,
+    sacramental data, and doctrinal content, falls under the jurisdiction of the competent Church authority: the Holy See, a Bishops' Conference, or a diocesan bishop. In
+    stewarding this data, the Foundation operates in filial submission to that authority, and works in collaboration with the institutions that hold it (bylaws Art. I §2).
+  - **Technical and practical implementation.** How software is built, which architecture it uses, and how it is deployed are decided within the Foundation and its projects,
+    within the canonical boundaries of [Criterion 1](./project-vetting-criteria.md). Ecclesial guidance on these matters, including that of the Ecclesial Advisory Council, is
+    advisory and non-binding (bylaws Art. VI §1).
+  - **Civil governance.** The Foundation is an independent civil non-profit 501(c)(3) corporation (pending approval from the IRS). Its Board of Directors has full authority
+    over its civil governance, including policy, finances, and strategic direction (bylaws Art. IV §1). Clerical status does not confer ecclesiastical jurisdiction within the
+    Foundation (Art. IV §2).
+
+  Final civil authority remains with the Board; final ecclesial authority remains with the Church (bylaws Art. VI §3). Within this framework, Project Management Committees
+  (PMCs) and the broader contributor community participate actively in the stewardship of Foundation Projects, in accordance with the principle of subsidiarity.
+
 - **Lifecycle stages.** Foundation Projects progress through defined stages: Proposal → Incubation → Graduation → Active Status (and eventually Retirement). See
   [lifecycle.md](./lifecycle.md) for details.
 

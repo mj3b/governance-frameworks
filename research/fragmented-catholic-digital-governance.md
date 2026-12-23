@@ -82,6 +82,13 @@ exists to prevent.
 build on each other's governance work, because the regulatory and canonical regimes they operate under are incompatible. An AI intake screening tool that passes muster in one
 diocese may be blocked in a neighboring one under criteria that were never designed to be interoperable.
 
+**Catholic institutions as builders.** The examples above cast Catholic institutions as buyers and evaluators of tools that others build, and much of the deployment pressure does
+come from commercial vendors. But Catholic institutions and the developers who serve them also build — liturgical calendars, identity systems, workflow engines, and, increasingly,
+AI tools of their own. The CDCF manifesto describes these as "tools built in the quiet of parish life … awaiting the nurture of a supportive community."[^13] Fragmentation costs
+builders as much as buyers: a tool built well for one diocese cannot simply be adopted by the next, so each institution rebuilds what another has already made. Shared standards
+and shared vetting change that. They let a tool built for one institution be generalized, reviewed once, and adopted by many — local ingenuity becoming, in the manifesto's
+words, "a global resource." Catholic institutions can and should build digital tools, including AI, and not only evaluate what vendors offer.
+
 ### Shared Digital Infrastructure
 
 The same pattern of fragmentation is visible — and in some cases far more entrenched — in the digital representation of realities that belong to the universal Church.
@@ -202,6 +209,10 @@ The USCCB's joint letter on AI principles warns explicitly that automated decisi
 domains "can reinforce existing biases or introduce a utilitarian approach devoid of necessary human considerations, with potentially devastating consequences."[^11] The letter
 affirms the importance of ethical principles and reasonable policy, and it, too, stops short of a shared operational standard.
 
+The _Rome Call for AI Ethics_ (2020), whose principles the CDCF manifesto adopts, shows the same pattern. Its six principles (transparency, inclusion, responsibility,
+impartiality, reliability, and security and privacy) are widely endorsed, but it leaves to each signatory and institution the work of turning them into requirements a tool can be
+checked against.[^14] A shared vetting standard is where that work can be done once, for every Catholic institution, rather than separately in each diocese.
+
 The gap between principle and protocol is the specific problem this research addresses. Subsidiarity requires that local institutions govern themselves. Solidarity requires that
 they do so within a framework coherent enough to serve the universal Church. Shared vetting standards and shared digital standards preserve diocesan authority while providing the
 solidarity layer that makes local authority coherent at scale.
@@ -300,5 +311,11 @@ and interoperability of the digital infrastructure those tools operate on.
     https://www.usccb.org/resources/joint-letter-artificial-intelligence-principles-and-priorities.
 
 [^12]:
-    Pope Leo XIV, "Message to Participants in the Builders AI Forum 2025," Vatican City, November 3, 2025,
-    https://www.vatican.va/content/leo-xiv/en/messages/pont-messages/2025/documents/20251103-messaggio-builders-aiforum.html.
+    Pope Leo XIV, "Address to Participants in the Conference 'Artificial Intelligence and Care of Our Common Home'," Vatican City, December 5, 2025,
+    https://www.vatican.va/content/leo-xiv/en/speeches/2025/december/documents/20251205-conferenza.html.
+
+[^13]: Catholic Digital Commons Foundation, _Manifesto_, "The Builder's Mandate: Vetting and Communalizing," https://catholicdigitalcommons.org/about/manifesto.
+
+[^14]:
+    Pontifical Academy for Life, Microsoft, IBM, FAO, and Italian Ministry of Innovation, _Rome Call for AI Ethics_, Rome, February 28, 2020,
+    https://www.romecall.org/wp-content/uploads/2022/03/RomeCall_Paper_web.pdf.
