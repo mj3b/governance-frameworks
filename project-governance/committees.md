@@ -52,6 +52,9 @@ Partners are not a governance tier: they do not review or approve projects throu
 - **Projects.** Partners may propose, sponsor, or contribute to CDCF projects, and their scholars may serve as reviewers or advisors where their expertise is needed.
 - **Recognition.** Partners may be recognized as Affiliates of the Foundation (bylaws Art. III §2).
 
+Where a partner contributes ecclesiastical data, the terms of its use, including whether it may be used to train or adapt AI models or be machine-translated, are agreed with the
+partner and recorded.
+
 The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties, and
 scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). In every
 collaboration, the Board must ensure that the partners' autonomy and authority are respected (Art. IV §3).
