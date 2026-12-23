@@ -25,7 +25,7 @@ Foundation Projects are technology initiatives that have been formally submitted
     stewarding this data, the Foundation operates in filial submission to that authority, and works in collaboration with the institutions that hold it (bylaws Art. I §2).
   - **Technical and practical implementation.** How software is built, which architecture it uses, and how it is deployed are decided within the Foundation and its projects, within the canonical boundaries of [Criterion 1](./project-vetting-criteria.md).
     Ecclesial guidance on these matters, including that of the Ecclesial Advisory Council, is advisory and non-binding (bylaws Art. VI §1).
-  - **Civil governance.** The Foundation is an independent 501(c)(3) corporation. Its Board of Directors has full authority over its civil governance, including policy, finances,
+  - **Civil governance.** The Foundation is an independent civil non-profit 501(c)(3) corporation (pending approval from the IRS). Its Board of Directors has full authority over its civil governance, including policy, finances,
     and strategic direction (bylaws Art. IV §1). Clerical status does not confer ecclesiastical jurisdiction within the Foundation (Art. IV §2).
 
   Final civil authority remains with the Board; final ecclesial authority remains with the Church (bylaws Art. VI §3). Within this framework, Project Management Committees
