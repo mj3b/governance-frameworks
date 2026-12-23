@@ -207,7 +207,7 @@ These eight criteria are grounded in three bodies of teaching held in common acr
 
 These criteria represent the incubation and graduation layer of a broader governance architecture currently under discussion within U.S.A. C-DART 1 (Catholic Deep AI Research Team), which is actively engaged in a structured planning process to evaluate and prioritize top AI trends facing Catholic institutions. Three research memos emerging from that process inform the design of these criteria and are submitted alongside this document.
 
-**[Fragmented Catholic AI Governance at Scale](./fragmented-catholic-ai-governance.md)** documents why Catholic institutions across dioceses, health systems, and education networks are producing dozens of incompatible governance standards for structurally identical use cases, and why a shared canonical baseline is urgent. This research provides the empirical foundation for the criteria's design.
+**[Fragmented Catholic AI Governance at Scale](./fragmented-catholic-ai-governance.md)** compares the published AI rules of ten U.S. dioceses. It finds broad agreement on principles, conflict on five ordinary questions, and separate vetting of the same tools with no shared record of the findings. The memo's March 2026 version informed the design of these criteria. It was revised on December 22, 2026.
 
 **[Governance-as-Code for Catholic AI Agent Deployment](./governance-as-code-catholic-ai.md)** argues that deployment policies should become machine-readable, auditable specifications operating as hard gates rather than advisory documents. This research informs Criterion 6's governance specification requirement and describes the more technically rigorous implementation this framework is designed to grow into.
 

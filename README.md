@@ -50,7 +50,7 @@ A project satisfying Gate 1 in full enters incubation. Graduation requires that 
 | [governance-as-code-catholic-ai.md](./ai-governance/governance-as-code-catholic-ai.md) | Research memo | Machine-enforceable deployment governance: turning policy documents into version-controlled schemas wired into deployment pipelines as hard gates. |
 | [trusted-synthetic-data-ministry-ai.md](./ai-governance/trusted-synthetic-data-ministry-ai.md) | Research memo | Synthetic data infrastructure for ministry-scale AI development across Catholic healthcare, education, and social services. |
 
-The three research memos form an integrated argument. The fragmentation memo establishes why shared standards are urgent. The governance-as-code memo provides the deployment enforcement architecture. The trusted synthetic data memo provides the data infrastructure that allows Catholic institutions to develop AI worthy of that governance architecture.
+The three research memos form an integrated argument. The fragmentation memo shows where the AI rules of ten U.S. dioceses agree and conflict, and why dioceses need a shared record of tool evaluations. The governance-as-code memo provides the deployment enforcement architecture. The trusted synthetic data memo provides the data infrastructure that allows Catholic institutions to develop AI worthy of that governance architecture.
 
 ---
 
@@ -59,6 +59,7 @@ The three research memos form an integrated argument. The fragmentation memo est
 | Source | Issuing Body | Year |
 |:---|:---|:---|
 | *Antiqua et Nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence* | Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education | January 2025 |
+| *Magnifica Humanitas* (encyclical on safeguarding the human person in the time of artificial intelligence) | Pope Leo XIV | May 2026 |
 | *Joint Letter on Artificial Intelligence: Principles and Priorities* | United States Conference of Catholic Bishops | June 2025 |
 | Address on AI and Care for Our Common Home | Pope Leo XIV | December 2025 |
 | Address to the Builders AI Forum | Pope Leo XIV | November 2025 |
