@@ -310,8 +310,8 @@ and interoperability of the digital infrastructure those tools operate on.
     https://www.usccb.org/resources/joint-letter-artificial-intelligence-principles-and-priorities.
 
 [^12]:
-    Pope Leo XIV, "Message to Participants in the Builders AI Forum 2025," Vatican City, November 3, 2025,
-    https://www.vatican.va/content/leo-xiv/en/messages/pont-messages/2025/documents/20251103-messaggio-builders-aiforum.html.
+    Pope Leo XIV, "Address to Participants in the Conference 'Artificial Intelligence and Care of Our Common Home'," Vatican City, December 5, 2025,
+    https://www.vatican.va/content/leo-xiv/en/speeches/2025/december/documents/20251205-conferenza.html.
 
 [^13]: Catholic Digital Commons Foundation, _Manifesto_, "The Builder's Mandate: Vetting and Communalizing," https://catholicdigitalcommons.org/about/manifesto.
 
