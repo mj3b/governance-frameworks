@@ -8,7 +8,8 @@ This document outlines the governance structure for CDCF technology projects, ba
 
 The highest level of oversight for the Catholic Digital Commons Foundation.
 
-- **Responsibility:** Final authority on mission alignment, canonical scope, and overall Foundation strategy.
+- **Responsibility:** Final civil authority on mission alignment and overall Foundation strategy, including whether projects stay within their
+  [canonical scope](./definitions.md). Final ecclesial authority remains with the Church (bylaws Art. VI §3).
 - **Authority:** Approves new projects for incubation and graduation based on recommendations from specialized committees.
 
 ## 2. Technical and Canonical Standards Committee (TCSC)
@@ -53,6 +54,9 @@ Partners are not a governance tier: they do not review or approve projects throu
   ecclesiastical data is curated with those who govern and study it.
 - **Projects.** Partners may propose, sponsor, or contribute to CDCF projects, and their scholars may serve as reviewers or advisors where their expertise is needed.
 - **Recognition.** Partners may be recognized as Affiliates of the Foundation (bylaws Art. III §2).
+
+Where a partner contributes ecclesiastical data, the terms of its use, including whether it may be used to train or adapt AI models or be machine-translated, are agreed with the
+partner and recorded.
 
 The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties, and
 scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). The CETF is

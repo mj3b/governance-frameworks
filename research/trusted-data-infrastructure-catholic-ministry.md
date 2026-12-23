@@ -93,13 +93,13 @@ vulnerable populations. Thousands of parishes hold additional data on the same f
 
 A distinct category of data stewardship concerns the digital representation of realities that belong to the universal Church and are not private data but shared patrimony.
 
-| Domain                    | What Must Be Represented                                                                        | Current State                                                                |
-| :------------------------ | :---------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------- |
-| **Liturgy**               | The General Roman Calendar, proper calendars, feast rankings, seasonal cycles                   | Multiple independent implementations with incompatible identifiers           |
-| **Sacred Scripture**      | Approved editions and translations from the Vulgate through modern vernaculars                  | No shared registry of editions; every application invents its own references |
-| **Magisterial Documents** | Encyclicals, apostolic constitutions, conciliar decrees, dicastery instructions                 | No standard identifier scheme for type, issuer, or authority level           |
-| **Canonical Structures**  | Dioceses, eparchies, parishes, religious institutes, including historical entities              | Every database uses its own numbering; no canonical digital directory exists |
-| **Sacramental Records**   | Baptism, confirmation, marriage, ordination records maintained across diocesan register systems | Diocesan databases are mutually incompatible; no data exchange standard      |
+| Domain                    | What Must Be Represented                                                                        | Current State                                                                       |
+| :------------------------ | :---------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------- |
+| **Liturgy**               | The General Roman Calendar, proper calendars, feast rankings, seasonal cycles                   | Multiple independent implementations with incompatible identifiers                  |
+| **Sacred Scripture**      | Approved editions and translations from the Vulgate through modern vernaculars                  | No shared registry of editions; every application invents its own references        |
+| **Magisterial Documents** | Encyclicals, apostolic constitutions, conciliar decrees, dicastery instructions                 | No standard identifier scheme for type, issuer, or authority level                  |
+| **Canonical Structures**  | Dioceses, eparchies, parishes, religious institutes, including historical entities              | Directories exist, but each uses its own numbering; no common identifiers link them |
+| **Sacramental Records**   | Baptism, confirmation, marriage, ordination records maintained across diocesan register systems | Diocesan databases are mutually incompatible; no data exchange standard             |
 
 This data does not face privacy constraints — the General Roman Calendar is public, the texts of Sacred Scripture are published, the documents of the Magisterium are freely
 available. What it faces is a standardization deficit. The Church's own understanding of its structures, rites, and traditions has no authoritative digital expression that software
@@ -109,7 +109,7 @@ The consequence is the fragmentation documented in the companion memo on [Cathol
 projects digitizing the same shared realities in ways that cannot interoperate, cannot be jointly validated, and cannot serve the universal Church's need for coherent digital
 infrastructure.
 
-Trusted data infrastructure for ecclesial data means shared, canonical standards — developed by ecclesial authorities, academic experts, and specialized technologists working
+Trusted data infrastructure for ecclesial data means shared reference standards — developed by ecclesial authorities, academic experts, and specialized technologists working
 together — that give the Church's shared patrimony a single, authoritative digital representation.
 
 ---
@@ -268,7 +268,7 @@ Both options operate on the same shared standards and schemas, so downstream sof
 centrally. The distinction is operational (where the data is hosted and under what terms) rather than structural (how the data is represented).
 
 This distinction matters because it determines what the CDCF can and should build. For Tier 1 data, the CDCF sets validation standards for synthetic data generation. For Tier 2
-data, the CDCF defines interoperability standards. For Tier 3 data, the CDCF can go further: it can define the canonical standards, maintain the authoritative datasets, and serve
+data, the CDCF defines interoperability standards. For Tier 3 data, the CDCF can go further: it can define the reference standards, maintain the authoritative datasets, and serve
 the shared baseline as operational infrastructure for the entire Catholic software ecosystem — with local adaptations served centrally where agreements permit, or federated where
 they do not.
 
@@ -290,7 +290,7 @@ know it, not in their place.
 | :--------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Tier 1: Sensitive institutional data** | Defines validation standards and certification criteria for synthetic data generation. Sets fidelity and privacy thresholds. Does not hold data. |
 | **Tier 2: Local institutional data**     | Defines interoperability standards and schema conventions. Does not hold data.                                                                   |
-| **Tier 3: Universal Church data**        | Defines canonical standards, maintains authoritative datasets, and serves the shared baseline with contributed local adaptations.                |
+| **Tier 3: Universal Church data**        | Defines reference standards, maintains authoritative datasets, and serves the shared baseline with contributed local adaptations.                |
 
 For Tier 1, the CDCF contributes governance expertise: fidelity and privacy thresholds a synthetic dataset must meet for certification, what a synthetic data generation process
 must demonstrate to receive CDCF certification (paralleling the project vetting criteria), and schema conventions that allow synthetic datasets from different institutions to be

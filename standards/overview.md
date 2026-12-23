@@ -85,3 +85,18 @@ CDCF standards and CDCF projects are distinct but complementary:
 
 A project's adherence to relevant CDCF standards may be considered as part of the [vetting criteria](../project-governance/project-vetting-criteria.md) for Foundation Project
 status, particularly under Criterion 3 (Transparency of Scope and Operation) and Criterion 8 (Governance, Maintenance, and Subsidiarity Compatibility).
+
+---
+
+## Status of CDCF standards
+
+CDCF standards are voluntary reference standards. Institutions and projects adopt them because shared representations make their work interoperable, not because the CDCF can
+require it: the Foundation is a civil nonprofit and holds no canonical authority. Its Ecclesial Advisory Council gives non-binding guidance, and final ecclesial authority remains
+with the Church (bylaws Art. VI).
+
+"Canonical" in a _canonical identifier_ carries its data and software sense: the reference form of an identifier that other representations map to. It is not a claim of canon-law
+status. Where a standard represents realities that canon law or the liturgical books govern, such as dioceses or liturgical celebrations, it follows the Church's determinations and
+does not make them; for standards touching on doctrine, liturgy, or canonical structure, the appropriate ecclesial authority is consulted before final approval, as described in the
+[standards committee process](./committees.md).
+
+Each data repository should state this sense in its README and in its registry metadata, so that it travels with the data.
