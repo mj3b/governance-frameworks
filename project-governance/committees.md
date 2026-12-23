@@ -4,31 +4,53 @@ This document outlines the governance structure for CDCF technology projects, ba
 
 ---
 
+## Who does what
+
+| Step                                | Body                                                             |
+| :---------------------------------- | :--------------------------------------------------------------- |
+| Initial screening                   | Technical Advisory Council                                       |
+| Technical review                    | Technical Advisory Council                                       |
+| Ecclesial guidance                  | Ecclesial Advisory Council (non-binding)                         |
+| Gate 1 and Gate 2 decisions         | Board, on the Technical Advisory Council's recommendation        |
+| Reconsideration of a no-go decision | Board                                                            |
+| Maintaining the vetting criteria    | Technical Advisory Council proposes, Board approves              |
+| Data repositories and standards     | Catholic Engineering Task Force, under the Board's authorization |
+
+> **Note:** The Board is revising the [bylaws](https://catholicdigitalcommons.org/about/bylaws) to name the Technical Advisory Council and the Catholic Engineering Task Force.
+> Until the revision is adopted, the Technical Advisory Council carries out the role of the Technology and Standards Committee (Art. V §1).
+
 ## 1. CDCF Board of Directors
 
 The highest level of oversight for the Catholic Digital Commons Foundation.
 
 - **Responsibility:** Final civil authority on mission alignment and overall Foundation strategy, including whether projects stay within their
   [canonical scope](./definitions.md). Final ecclesial authority remains with the Church (bylaws Art. VI §3).
-- **Authority:** Approves new projects for incubation and graduation based on recommendations from specialized committees.
+- **Authority:** Approves new projects for incubation and graduation based on the recommendations of the Technical Advisory Council.
 
-## 2. Technical and Canonical Standards Committee (TCSC)
+## 2. Technical Advisory Council (TAC)
 
-A central body responsible for defining and maintaining the CDCF Project Vetting Criteria. It reviews projects; data repositories and technical standards are curated separately,
-by the [Catholic Engineering Task Force](../standards/committees.md) (CETF).
+Screens project proposals, reviews projects against the Gate 1 and Gate 2 criteria, and maintains the [CDCF Project Vetting Criteria](./project-vetting-criteria.md). It makes
+recommendations; the Board decides.
 
-- **Composition:** Experts in Catholic theology, canon law, technology, and governance.
-- **Responsibility:** Reviewing project proposals and evaluating incubating projects against the Gate 1 and Gate 2 criteria.
+## 3. Ecclesial Advisory Council (EAC)
 
-## 3. Project Management Committee (PMC)
+Gives the Board non-binding ecclesial, theological, and canonical guidance (bylaws Art. VI). It may review major projects and initiatives, and advise on their doctrinal,
+canonical, and pastoral implications. Final ecclesial authority remains with the Church.
+
+## 4. Catholic Engineering Task Force (CETF)
+
+Curates the CDCF's data repositories and technical standards, which are not reviewed as projects. It is a separate body from the TAC and reports directly to the Board. See [The
+Catholic Engineering Task Force](../standards/committees.md).
+
+## 5. Project Management Committee (PMC)
 
 Each active CDCF project is governed by its own PMC.
 
 - **Composition:** Committed maintainers and contributors who have demonstrated merit and alignment with the CDCF mission.
 - **Responsibility:** Day-to-day management of the project, including technical direction, security, documentation, and community growth.
-- **Accountability:** The PMC is accountable to the CDCF Board through the TCSC.
+- **Accountability:** The PMC is accountable to the CDCF Board through the TAC.
 
-## 4. The CDCF Community
+## 6. The CDCF Community
 
 The CDCF is an open commons. The community includes:
 
@@ -37,7 +59,7 @@ The CDCF is an open commons. The community includes:
 - **Advisors:** Bishops, theologians, and experts who provide guidance on mission and canonical alignment.
 - **Partners:** Church institutions, Catholic universities and ecclesiastical faculties, and Catholic learned societies that collaborate with the CDCF (see below).
 
-## 5. Partnerships
+## 7. Partnerships
 
 Three of the Foundation's five chartered purposes (bylaws Art. I §2) are collaborations rather than project governance:
 

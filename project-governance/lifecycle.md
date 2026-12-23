@@ -32,7 +32,7 @@ diocese well can, through the commons, serve many.
 Any community member or institution can propose a project for CDCF consideration, including a tool it has already built for its own needs.
 
 - **Submission:** A project proposal is submitted via a formal request, including a clear statement of purpose and its potential service to the Church.
-- **Initial Review:** The CDCF board or a designated committee performs an initial screening for mission alignment and canonical scope.
+- **Initial Review:** The [Technical Advisory Council](./committees.md) (TAC) performs an initial screening for mission alignment and canonical scope.
 
 ## 2. Incubation (Gate 1)
 

@@ -7,7 +7,8 @@ This document provides a shared vocabulary for the Catholic Digital Commons Foun
 ## Foundation Roles
 
 - **CDCF Board:** The primary governing body of the Foundation.
-- **TCSC (Technical and Canonical Standards Committee):** The expert body that maintains vetting criteria and reviews project alignment.
+- **TAC (Technical Advisory Council):** The body that screens and reviews projects and maintains the vetting criteria. It makes recommendations to the Board.
+- **EAC (Ecclesial Advisory Council):** The body that gives the Board non-binding ecclesial, theological, and canonical guidance (bylaws Art. VI).
 - **CETF (Catholic Engineering Task Force):** The body that curates the CDCF's data repositories and technical standards, through a working group for each one. It recruits
   members through the CDCF's partnerships with Catholic universities, ecclesiastical faculties, and learned societies, and reports directly to the Board. Once the Board has
   expressly authorized it (bylaws Art. V §2), the CETF may approve releases. Until then, its approvals are recommendations to the Board. Data repositories and standards are not
@@ -35,7 +36,7 @@ autonomy and authority (Art. IV §3).
 
 ## Project Stages
 
-- **Incubating:** A project that has been accepted by the TCSC but has not yet met all criteria for graduation.
+- **Incubating:** A project that has been accepted by the Board at Gate 1, on the TAC's recommendation, but has not yet met all criteria for graduation.
 - **Active (Graduated):** A project that has satisfied all 8 vetting criteria and is recommended for wide-scale deployment.
 - **Retired (Attic):** A project that is no longer maintained but remains available for reference.
 
