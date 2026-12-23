@@ -17,7 +17,7 @@
 5. [AI Governance Case Study: Three Dioceses Building in Isolation](#ai-governance-case-study-three-dioceses-building-in-isolation)
 6. [The Acceleration Curve](#the-acceleration-curve)
 7. [Subsidiarity Without Solidarity](#subsidiarity-without-solidarity)
-8. [What a Shared Canonical Standard Provides](#what-a-shared-canonical-standard-provides)
+8. [What a Shared Reference Standard Provides](#what-a-shared-reference-standard-provides)
 9. [Relationship to the CDCF](#relationship-to-the-cdcf)
 10. [Bibliography](#bibliography)
 
@@ -53,7 +53,7 @@ editions differently. Every diocesan database uses its own parish numbering sche
 of digitization proceeding without shared standards.
 
 The result is that Catholic institutions are caught between competing regulatory logics for their technology deployments and incompatible data models for their shared digital
-infrastructure, without a shared canonical protocol that could provide coherent guidance across either dimension.
+infrastructure, without a shared common framework that could provide coherent guidance across either dimension.
 
 ---
 
@@ -93,13 +93,13 @@ words, "a global resource." Catholic institutions can and should build digital t
 
 The same pattern of fragmentation is visible — and in some cases far more entrenched — in the digital representation of realities that belong to the universal Church.
 
-| Domain                    | What Is Shared                                                   | What Is Fragmented                                                               |
-| :------------------------ | :--------------------------------------------------------------- | :------------------------------------------------------------------------------- |
-| **Liturgy**               | The Roman Rite, the General Roman Calendar, proper calendars     | Every app defines its own feast identifiers, calendar logic, and data structures |
-| **Sacred Scripture**      | The approved texts and editions of the Catholic Bible            | Every platform references editions, books, and verses in its own schema          |
-| **Magisterial Documents** | Encyclicals, apostolic constitutions, decrees of the Magisterium | No shared digital identifiers for document types, issuers, or authority levels   |
-| **Canonical Structures**  | Dioceses, parishes, religious institutes, ecclesial movements    | Every database uses its own numbering; no canonical digital directory exists     |
-| **Sacramental Records**   | The Church's sacramental register system                         | Diocesan databases are mutually incompatible; no data exchange standard exists   |
+| Domain                    | What Is Shared                                                   | What Is Fragmented                                                                  |
+| :------------------------ | :--------------------------------------------------------------- | :---------------------------------------------------------------------------------- |
+| **Liturgy**               | The Roman Rite, the General Roman Calendar, proper calendars     | Every app defines its own feast identifiers, calendar logic, and data structures    |
+| **Sacred Scripture**      | The approved texts and editions of the Catholic Bible            | Every platform references editions, books, and verses in its own schema             |
+| **Magisterial Documents** | Encyclicals, apostolic constitutions, decrees of the Magisterium | No shared digital identifiers for document types, issuers, or authority levels      |
+| **Canonical Structures**  | Dioceses, parishes, religious institutes, ecclesial movements    | Directories exist, but each uses its own numbering; no common identifiers link them |
+| **Sacramental Records**   | The Church's sacramental register system                         | Diocesan databases are mutually incompatible; no data exchange standard exists      |
 
 These are not peripheral concerns. The Liturgy, the Bible, Canon Law, and the Magisterium constitute the shared patrimony of the universal Church. Their digitization is not
 optional — it is already happening, in hundreds of independent projects worldwide. The question is whether that digitization proceeds under shared standards that preserve the
@@ -129,7 +129,7 @@ reference a Magisterial document must create its own classification from scratch
 
 **Canonical structures.** The Church's organizational structure — dioceses, eparchies, archdioceses, parishes, religious institutes, ecclesial movements — has no shared digital
 directory with stable identifiers. Diocesan databases, national directories, and Vatican records each use their own numbering schemes. Historical entities that have been merged,
-suppressed, or renamed compound the complexity. A researcher or developer seeking to build software that operates across diocesan boundaries has no canonical digital reference
+suppressed, or renamed compound the complexity. A researcher or developer seeking to build software that operates across diocesan boundaries has no shared digital reference
 point.
 
 The common thread is that each of these domains represents a shared reality of the universal Church being digitized independently by dozens of actors, producing incompatible
@@ -172,7 +172,7 @@ The fragmentation problem is active and accelerating across both dimensions.
 
 **AI deployment** in enterprise and institutional contexts moved from prototype to viral adoption in approximately 60 days in several documented cases in 2024 and 2025.[^8]
 Catholic institutions are operating on a 12–18 month lag behind commercial deployment curves, which means the governance window is narrow and closing. Every month that passes
-without a shared canonical governance process, another diocese builds something incompatible. Vendors begin designing products to the fragmented landscape rather than to a unified
+without a shared governance process, another diocese builds something incompatible. Vendors begin designing products to the fragmented landscape rather than to a unified
 Catholic standard. Contracts get signed. Systems get deployed. Technical debt accumulates.
 
 **Digital infrastructure** fragmentation operates on a longer but equally consequential timeline. Every liturgical software project that launches with its own identifier scheme,
@@ -191,17 +191,18 @@ governance failure.
 
 _Antiqua et Nova_ (§42) affirms that the responsibility for managing AI wisely "pertains to every level of society, guided by the principle of subsidiarity."[^9] Dioceses building
 their own governance structures — whether for AI tools or for local technology projects — are doing exactly what subsidiarity asks them to do. The problem is that subsidiarity
-without a shared canonical foundation produces incompatible local standards that cannot serve institutions like CommonSpirit or the Catholic Charities network, which operate across
+without a shared common foundation produces incompatible local standards that cannot serve institutions like CommonSpirit or the Catholic Charities network, which operate across
 diocesan lines, nor the universal Church, whose shared patrimony requires shared digital representations.
 
 Catholic Social Teaching is precise on this point. _Mensuram Bonam_ articulates that subsidiarity is considerably more than simple delegation, which often allows larger bodies to
 retain power and ultimate control. Authentic subsidiarity "distributes roles and power horizontally, creating mutual accountability from all levels towards the common good."[^10]
 Fragmented diocesan governance models and incompatible digital implementations are therefore not simply a failure of coordination; they represent a failure to execute the horizontal
-mutual accountability that subsidiarity itself requires. The CDCF is designed to fulfill that requirement: preserving local authority while establishing the mutual accountability
-that isolated local action cannot provide.
+mutual accountability that subsidiarity itself requires. The CDCF is designed to help meet that requirement: preserving local authority while establishing the mutual accountability
+that isolated local action cannot provide. It does so through voluntary standards and non-binding guidance that institutions choose to adopt, not through any canonical
+authority of its own.
 
 The Magisterium has provided rich doctrinal grounding for why human dignity, moral agency, and genuine human control over technology matter (_Antiqua et Nova_ is precise and
-substantial on these points).[^9] Operational protocols that translate those principles into shared canonical governance processes and shared digital standards remain to be
+substantial on these points).[^9] Operational protocols that translate those principles into shared governance processes and shared digital standards remain to be
 developed. A diocese receiving a vendor proposal for its schools or hospitals has principle-level guidance and no procedural framework for acting on it. A developer building
 liturgical software has the texts of the Roman Rite and no shared digital standard for representing them.
 
@@ -219,7 +220,12 @@ solidarity layer that makes local authority coherent at scale.
 
 ---
 
-## What a Shared Canonical Standard Provides
+## What a Shared Reference Standard Provides
+
+> **A note on "canonical."** In canon law, _canonical_ refers to the Church's own law and authority. In data and software, a _canonical_ identifier is simply the reference form
+> that other representations map to. The CDCF is a civil nonprofit corporation; its standards are voluntary reference standards, and they carry no canonical force.
+> Ecclesial guidance to the Foundation comes from its Ecclesial Advisory Council, which is non-binding (bylaws Art. VI), and final ecclesial authority remains with the Church.
+> Where this memo speaks of canonical authority, obligations, or instruments, it means canon law; where it speaks of canonical identifiers, it means reference identifiers.
 
 Shared standards — for technology governance and for the digital representation of Catholic realities — resolve the fragmentation problem at the points where it is most tractable.
 
@@ -228,7 +234,7 @@ its own evaluation methodology from scratch, a shared standard provides a common
 evaluated against the shared standard have assurance of meeting Catholic institutional requirements across diocesan lines. Institutions operating across multiple dioceses,
 including health systems, Catholic Charities networks, and school systems, can deploy tools under a single governance framework rather than reconfiguring for every jurisdiction.
 
-**For shared digital infrastructure,** canonical data standards resolve fragmentation at the representation layer, before incompatible implementations become entrenched. A shared
+**For shared digital infrastructure,** shared reference data standards resolve fragmentation at the representation layer, before incompatible implementations become entrenched. A shared
 identifier scheme for liturgical celebrations means that any liturgical software project can exchange data with any other. A shared registry of Catholic Bible editions means that
 Scripture references are portable across applications. A shared digital directory of dioceses and parishes means that systems built in different jurisdictions can interoperate by
 default. Each standard reduces the cost of building Catholic software, eliminates redundant effort, and ensures that the digital representation of the Church's shared patrimony
@@ -236,7 +242,7 @@ reflects the ecclesial unity of what it represents.
 
 Both categories of standard also function as market safeguards. Pope Leo XIV has demanded that technology governance ensure technology "truly serves the common good, and is not
 just used to accumulate wealth and power in the hands of a few."[^12] A fragmented landscape — whether of diocesan AI policies or of incompatible liturgical data models — is
-precisely the condition that allows vendors to exploit incompatible standards, accumulating data and market position at the expense of local ministries. Shared canonical standards
+precisely the condition that allows vendors to exploit incompatible standards, accumulating data and market position at the expense of local ministries. Shared reference standards
 close that opening.
 
 _Antiqua et Nova_ further establishes that "greater autonomy heightens each person's responsibility across various aspects of communal life."[^9] Catholic institutions exercise

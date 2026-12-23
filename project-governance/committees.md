@@ -8,7 +8,8 @@ This document outlines the governance structure for CDCF technology projects, ba
 
 The highest level of oversight for the Catholic Digital Commons Foundation.
 
-- **Responsibility:** Final authority on mission alignment, canonical scope, and overall Foundation strategy.
+- **Responsibility:** Final civil authority on mission alignment and overall Foundation strategy, including whether projects stay within their
+  [canonical scope](./definitions.md). Final ecclesial authority remains with the Church (bylaws Art. VI §3).
 - **Authority:** Approves new projects for incubation and graduation based on recommendations from specialized committees.
 
 ## 2. Technical and Canonical Standards Committee (TCSC)

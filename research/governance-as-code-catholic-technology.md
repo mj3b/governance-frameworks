@@ -53,8 +53,8 @@ regulators, diocesan authorities, or institutional leadership can examine after 
 
 The schemas themselves define the governance criteria: what evidence of testing is required, what data domains the system is permitted to touch, what level of human oversight it
 operates under, who the named accountable person is, what conditions require escalation to a higher authority, and — for projects in domains covered by CDCF standards — whether the
-project's data representations conform to the canonical schemas. These are the same questions the CDCF Vetting Criteria ask. Governance-as-code is the technical architecture that
-makes those questions into enforceable gates rather than advisory checklists.
+project's data representations conform to the CDCF's reference schemas. These are the same questions the CDCF Vetting Criteria ask. Governance-as-code is the technical architecture
+that makes those questions into enforceable gates rather than advisory checklists.
 
 This is distinct from using AI to govern technology. The gate decision in a governance-as-code architecture is deterministic: a schema either passes or it does not, based on
 explicit criteria defined in advance by human authorities. AI can assist with evidence synthesis and risk surfacing within the pipeline, but the gate logic itself remains under
@@ -84,12 +84,12 @@ against. A vendor can acknowledge all three documents and deploy a non-compliant
 Scripture editions, a project can claim compliance without being verified. Without machine-enforceable schemas defining what conformance to a CDCF standard looks like, standards
 adoption depends on voluntary discipline rather than architectural enforcement.
 
-Governance-as-code changes both structural relationships. A shared canonical governance schema — a baseline set of machine-executable policies encoding the principles of _Antiqua
+Governance-as-code changes both structural relationships. A shared reference governance schema — a baseline set of machine-executable policies encoding the principles of _Antiqua
 et Nova_,[^3] the USCCB principles,[^4] the Ethical and Religious Directives, and the CDCF data standards into version-controlled, reusable specifications — would let any diocese
 adopt the shared baseline and extend it with local requirements. Subsidiarity is preserved because local authority still governs local decisions. Solidarity is achieved because
 every institution operating on the shared baseline is interoperable.
 
-A vendor serving Catholic schools would face one canonical schema with optional diocesan extensions rather than dozens of incompatible checklists. A Catholic hospital system
+A vendor serving Catholic schools would face one shared baseline schema with optional diocesan extensions rather than dozens of incompatible checklists. A Catholic hospital system
 operating across diocesan lines could deploy uniformly because the governance infrastructure is compatible across jurisdictions. A liturgical software project could verify its
 conformance to CDCF calendar identifiers as part of every build. The governance becomes as portable as the tools it governs.
 
@@ -135,15 +135,17 @@ purposes. Naming the six principles in the criteria, and closing the gaps in the
 
 A mature governance-as-code architecture for Catholic technology deployment operates across three layers, each serving a distinct institutional function.
 
-| Layer                   | Function                                                                                                                                                                                                                                                            | Primary Users                            | CDCF Role                              |
-| :---------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | :--------------------------------------- | :------------------------------------- |
-| **Infrastructure**      | CI/CD pipeline hooks, Kubernetes admission controllers, deployment gate logic, standards validation checks. Where schemas execute as hard gates and audit trails are generated.                                                                                     | Developers and DevOps teams              | Contributes schema specifications      |
-| **Governance Platform** | Schema library: version-controlled policy specifications, risk classification logic, canonical Catholic governance baseline, CDCF standards conformance schemas. Where Catholic moral theology and canonical requirements are encoded as machine-readable criteria. | Diocesan IT offices and governance leads | Stewards the shared canonical baseline |
-| **Application**         | Institutional-facing tools: onboarding workflows, risk dashboards, standards compliance reports, audit artifacts for diocesan leadership and external regulators.                                                                                                   | Parish and school administrators         | Provides templates and tooling         |
+| Layer                   | Function                                                                                                                                                                                                                                                         | Primary Users                            | CDCF Role                         |
+| :---------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :-------------------------------- |
+| **Infrastructure**      | CI/CD pipeline hooks, Kubernetes admission controllers, deployment gate logic, standards validation checks. Where schemas execute as hard gates and audit trails are generated.                                                                                  | Developers and DevOps teams              | Contributes schema specifications |
+| **Governance Platform** | Schema library: version-controlled policy specifications, risk classification logic, shared Catholic governance baseline, CDCF standards conformance schemas. Where Catholic moral theology and canonical requirements are encoded as machine-readable criteria. | Diocesan IT offices and governance leads | Stewards the shared baseline      |
+| **Application**         | Institutional-facing tools: onboarding workflows, risk dashboards, standards compliance reports, audit artifacts for diocesan leadership and external regulators.                                                                                                | Parish and school administrators         | Provides templates and tooling    |
+
+Each encoded requirement cites the canon, document or determination it implements, and is labeled as the CDCF's reference encoding, open to correction by the competent authority.
 
 These three layers correspond directly to the three levels of institutional capacity Catholic organizations actually have. A small parish or school operates primarily at the
 application layer, using governance tools without needing to understand the infrastructure underneath. A diocesan IT office operates at the governance platform layer, adopting and
-extending canonical schemas for local context. A large Catholic health system or university operates at the infrastructure layer, embedding governance gates into its own CI/CD
+extending the shared schemas for local context. A large Catholic health system or university operates at the infrastructure layer, embedding governance gates into its own CI/CD
 pipelines.
 
 ---
@@ -198,7 +200,7 @@ deployment governance in high-risk AI categories.[^10] Catholic healthcare, educ
 | EU AI Act GPAI obligations | European Union    | All three gaps present at scale                        |
 
 An AI-specific governance-as-code implementation encodes the AI domain extensions from the CDCF Vetting Criteria — training data disclosure, subgroup performance analysis,
-canonical boundary conditions — as machine-enforceable schemas within the shared canonical baseline. This distinct from using AI to govern AI: the gate logic remains deterministic,
+canonical boundary conditions — as machine-enforceable schemas within the shared baseline. This is distinct from using AI to govern AI: the gate logic remains deterministic,
 and an AI-governed pipeline would require governance of its own, creating a regress that deterministic schema enforcement avoids.
 
 ---
@@ -212,7 +214,7 @@ expressed as machine-readable validation schemas. A liturgical software project 
 A catechetical platform that references Magisterial documents can validate its identifiers against the CMDDR schema at deployment time.
 
 This shifts standards compliance from a documentation claim ("we follow CDCF standards") to an architectural fact ("our pipeline verifies CDCF standards on every build"). The
-governance platform layer maintains the canonical schemas, and the infrastructure layer enforces them — the same architecture that governs deployment ethics also governs data
+governance platform layer maintains the shared schemas, and the infrastructure layer enforces them — the same architecture that governs deployment ethics also governs data
 interoperability.
 
 For Catholic institutions, this integration is significant. A project that passes both the vetting criteria gates and the standards conformance gates carries a level of assurance
@@ -226,7 +228,7 @@ Church, both verified by machine-enforceable evidence rather than self-attestati
 Full technical implementation of governance-as-code at the infrastructure layer is beyond the current capacity of most Catholic institutions, and overstating that capacity would
 produce the kind of governance credibility gap this framework is designed to prevent. Most Catholic institutions, including well-resourced dioceses and health systems, currently
 operate at the application layer at best. They have policy documents. Some have review committees. Very few have version-controlled governance schemas. None, to the knowledge of
-this research, have canonical Catholic governance schemas embedded as hard gates in CI/CD deployment pipelines.
+this research, have shared Catholic governance schemas embedded as hard gates in CI/CD deployment pipelines.
 
 That gap is the opportunity, and it is the reason the CDCF Vetting Criteria are structured as they are. Criterion 6 requires a written, reviewable governance specification and
 architectural compatibility with future enforcement. Full infrastructure-layer implementation is aspirational at the incubation stage. The governance specification written today
@@ -249,8 +251,10 @@ The CDCF Vetting Criteria represent that evaluation standard. Criterion 6 asks s
 appeal processes in a written, reviewable document. That specification is the first step toward a machine-executable schema. An institution that has written a rigorous governance
 specification for one project has done most of the intellectual work required to encode that specification as a reusable governance schema.
 
-The CDCF is positioned to maintain the canonical schema library that individual institutions extend rather than build independently. That is the solidarity layer described in the
-fragmentation memo: a shared baseline that preserves local authority while making Catholic technology governance interoperable at scale.
+The CDCF is positioned to maintain a shared reference schema library that individual institutions extend rather than build independently. It would do so in collaboration
+with Church institutions, Catholic universities and ecclesiastical faculties, and learned societies, as its bylaws provide (Art. I §2), not on their behalf. The library is
+voluntary: it offers a baseline institutions can adopt, and it carries no canonical force. That is the solidarity layer described in the fragmentation memo: a shared baseline that
+preserves local authority while making Catholic technology governance interoperable at scale.
 
 Three concrete actions follow from this research for Catholic institutions at any level of technical maturity.
 
