@@ -58,6 +58,7 @@ Partners are not a governance tier: they do not review or approve projects throu
 Where a partner contributes ecclesiastical data, the terms of its use, including whether it may be used to train or adapt AI models or be machine-translated, are agreed with the
 partner and recorded.
 
-The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties, and
-scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). The CETF is
-constituted and coordinated through it. In every collaboration, the Board must ensure that the partners' autonomy and authority are respected (Art. IV §3).
+The bylaws allow the Board to establish an **Academic and Scholarly Collaboration Committee** to coordinate relationships with Catholic universities, ecclesiastical faculties,
+and scholarly associations (Art. V §1). Like every committee, it would make recommendations and could not act for the Board unless expressly authorized (Art. V §2). It may help
+the CETF recruit members, but the CETF is a separate body and reports directly to the Board. In every collaboration, the Board must ensure that the partners' autonomy and
+authority are respected (Art. IV §3).

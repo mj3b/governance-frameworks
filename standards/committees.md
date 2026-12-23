@@ -24,11 +24,14 @@ Software that implements or serves a data repository or standard, such as an API
 
 The CETF is formed through the CDCF's academic partnerships. Its members are drawn chiefly from Catholic universities and ecclesiastical faculties (bylaws Art. I §2, purpose 3) and
 from Catholic associations and learned societies (purpose 4), together with participants from Church institutions and practitioners, as described under
-[Composition](#composition). It is constituted and coordinated through the **Academic and Scholarly Collaboration Committee** (bylaws Art. V §1), and reports to the Board through
-that committee.
+[Composition](#composition).
 
-Committees of the Foundation make recommendations and act for the Board only where expressly authorized (bylaws Art. V §2). The CETF approves releases of data repositories and
-standards under that authorization from the Board.
+The CETF is a body of its own, distinct from the Technical Advisory Council, and reports directly to the Board. It recruits members through the Foundation's academic
+partnerships, with the help of the Academic and Scholarly Collaboration Committee (bylaws Art. V §1) if the Board establishes one.
+
+Once the Board has expressly authorized it (bylaws Art. V §2), the CETF may approve releases. Until then, its approvals are recommendations to the Board.
+
+> **Current status:** the CETF's working groups have not yet been formally constituted.
 
 ---
 
@@ -108,6 +111,11 @@ CETF working groups follow an open, iterative process:
 - **Drafting.** The working group produces an initial draft of the data repository or standard, drawing on existing scholarship, data sources, and practical implementations.
 - **Community review.** Drafts are published for public review. Feedback is solicited from the broader Catholic developer community, ecclesial institutions, and academic experts.
 - **Revision.** The working group revises the draft in response to feedback, documenting substantive changes and the rationale for decisions.
+- **Quality assurance.** Before a release is submitted for approval, it is checked by at least one person who had no role in preparing it. That person may be a member of another
+  working group, or a member of the same working group with no role in that release. QA checks that the data is complete and consistent, that identifiers are unique and stable,
+  that sources are cited, and that the release conforms to its schema. The result is recorded with the release, and any problems found are resolved before approval.
+- **Theological review.** A record that assesses doctrinal authority is released only after explicit theological review by a named reviewer, recorded in the record, which also
+  states whether AI tools drafted or extracted it.
 - **Approval.** The final draft is submitted to the CETF for approval. For data repositories and standards touching on matters of doctrine, liturgy, or canonical structure, the
   competent ecclesial authority is consulted before final approval. Until a release is approved, its identifiers are drafts.
 - **Publication.** Approved releases are published in the CDCF's repositories and are versioned for ongoing maintenance.

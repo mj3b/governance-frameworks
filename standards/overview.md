@@ -43,8 +43,9 @@ implement the standards.
 ## Proposed standards
 
 The CDCF has begun proposing standards in areas where the need for interoperability is most immediate. The following are **initial proposals** — preliminary work intended to seed
-the conversation and provide a starting point. Each proposal is reviewed and refined by a working group of the [Catholic Engineering Task Force](./committees.md) (CETF). The CETF itself,
-acting under authorization from the Board, approves each release. Data repositories and standards follow this CETF process, not the project lifecycle and vetting criteria.
+the conversation and provide a starting point. Each proposal is reviewed and refined by a working group of the [Catholic Engineering Task Force](./committees.md) (CETF). Once the
+Board has expressly authorized it (bylaws Art. V §2), the CETF may approve releases. Until then, its approvals are recommendations to the Board. Data repositories and standards
+follow this CETF process, not the project lifecycle and vetting criteria.
 
 | Standard                                                        | Repository                                                  | Status   | Description                                                                                                                                                                                                                                     |
 | :-------------------------------------------------------------- | :---------------------------------------------------------- | :------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,8 +53,9 @@ acting under authorization from the Board, approves each release. Data repositor
 | **CRMETDR** — Common Roman Missal Editio Typica Data Repository | [CatholicOS/crmetdr](https://github.com/CatholicOS/crmetdr) | Proposed | Canonical identifiers for every published edition of the Latin Roman Missal, from the first _Missale Romanum_ of 1474 through the 2008 reimpressio emendata, including a scheme for identifying vernacular translations.                        |
 | **CLEDR** — Common Liturgical Events Data Repository            | [CatholicOS/cledr](https://github.com/CatholicOS/cledr)     | Proposed | Canonical identifiers for liturgical celebrations (solemnities, feasts, memorials, etc.) in the Temporale and Sanctorale cycles, with cross-mappings to existing implementations (LitCal API, RomCal, ePrex).                                   |
 
-> **Note:** These repositories represent proposed work, not completed standards. Their identifiers remain drafts until the CETF approves a release. The repositories serve as a
-> starting point for discussion and as an invitation for the Catholic community to participate in their development through the CETF.
+> **Note:** These repositories represent proposed work, not completed standards. No CETF working group has yet been formally constituted for any of them, and their identifiers
+> remain drafts until a release is approved. The repositories serve as a starting point for discussion and as an invitation for the Catholic community to participate in their
+> development through the CETF.
 
 ---
 
@@ -97,6 +99,6 @@ with the Church (bylaws Art. VI).
 "Canonical" in a _canonical identifier_ carries its data and software sense: the reference form of an identifier that other representations map to. It is not a claim of canon-law
 status. Where a standard represents realities that canon law or the liturgical books govern, such as dioceses or liturgical celebrations, it follows the Church's determinations and
 does not make them; for standards touching on doctrine, liturgy, or canonical structure, the appropriate ecclesial authority is consulted before final approval, as described in the
-[standards committee process](./committees.md).
+[CETF working process](./committees.md#working-process).
 
 Each data repository should state this sense in its README and in its registry metadata, so that it travels with the data.
