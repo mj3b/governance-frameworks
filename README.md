@@ -96,7 +96,7 @@ Catholic university CS departments, and practitioners — define canonical ident
 | _Joint Letter on Artificial Intelligence: Principles and Priorities_                               | United States Conference of Catholic Bishops                                    | June 2025     |
 | Address on AI and Care for Our Common Home                                                         | Pope Leo XIV                                                                    | December 2025 |
 | Address to the Builders AI Forum                                                                   | Pope Leo XIV                                                                    | November 2025 |
-| _Rome Call for AI Ethics_                                                                          | Pontifical Academy of Life                                                      | 2020          |
+| _Rome Call for AI Ethics_                                                                          | Pontifical Academy for Life                                                     | 2020          |
 | _Mensuram Bonam: Faith-Based Measures for Catholic Investors_                                      | Pontifical Academy of Social Sciences                                           | 2022          |
 | Statement on the EU Artificial Intelligence Act                                                    | COMECE                                                                          | 2024          |
 | _Inteligencia Artificial: Una mirada pastoral desde América Latina y el Caribe_                    | CELAM                                                                           | May 2025      |

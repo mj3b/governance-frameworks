@@ -202,6 +202,10 @@ The USCCB's joint letter on AI principles warns explicitly that automated decisi
 domains "can reinforce existing biases or introduce a utilitarian approach devoid of necessary human considerations, with potentially devastating consequences."[^11] The letter
 affirms the importance of ethical principles and reasonable policy, and it, too, stops short of a shared operational standard.
 
+The _Rome Call for AI Ethics_ (2020), whose principles the CDCF manifesto adopts, shows the same pattern. Its six principles (transparency, inclusion, responsibility,
+impartiality, reliability, and security and privacy) are widely endorsed, but it leaves to each signatory and institution the work of turning them into requirements a tool can be
+checked against.[^14] A shared vetting standard is where that work can be done once, for every Catholic institution, rather than separately in each diocese.
+
 The gap between principle and protocol is the specific problem this research addresses. Subsidiarity requires that local institutions govern themselves. Solidarity requires that
 they do so within a framework coherent enough to serve the universal Church. Shared vetting standards and shared digital standards preserve diocesan authority while providing the
 solidarity layer that makes local authority coherent at scale.
@@ -301,3 +305,7 @@ and interoperability of the digital infrastructure those tools operate on.
 [^12]:
     Pope Leo XIV, "Message to Participants in the Builders AI Forum 2025," Vatican City, November 3, 2025,
     https://www.vatican.va/content/leo-xiv/en/messages/pont-messages/2025/documents/20251103-messaggio-builders-aiforum.html.
+
+[^14]:
+    Pontifical Academy for Life, Microsoft, IBM, FAO, and Italian Ministry of Innovation, _Rome Call for AI Ethics_, Rome, February 28, 2020,
+    https://www.romecall.org/wp-content/uploads/2022/03/RomeCall_Paper_web.pdf.
