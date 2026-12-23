@@ -50,7 +50,7 @@ A project satisfying Gate 1 in full enters incubation. Graduation requires that 
 | [governance-as-code-catholic-ai.md](./ai-governance/governance-as-code-catholic-ai.md) | Research memo | Which diocesan AI rules software can enforce, which a record can prove, and which only a person can keep, with a small tested gate and a decision record. Revised December 22, 2026. |
 | [trusted-synthetic-data-ministry-ai.md](./ai-governance/trusted-synthetic-data-ministry-ai.md) | Research memo | Synthetic data infrastructure for ministry-scale AI development across Catholic healthcare, education, and social services. |
 
-The three research memos form an integrated argument. The fragmentation memo shows where the AI rules of ten U.S. dioceses agree and conflict, and why dioceses need a shared record of tool evaluations. The governance-as-code memo provides the deployment enforcement architecture. The trusted synthetic data memo provides the data infrastructure that allows Catholic institutions to develop AI worthy of that governance architecture.
+The three research memos form an integrated argument. The fragmentation memo shows where the AI rules of ten U.S. dioceses agree and conflict, and why dioceses need a shared record of tool evaluations. The governance-as-code memo sorts those rules by what software can enforce, what a record can prove and what only a person can keep, and proposes a governance architecture to match. The trusted synthetic data memo provides the data infrastructure that allows Catholic institutions to develop AI worthy of that governance architecture.
 
 ---
 
