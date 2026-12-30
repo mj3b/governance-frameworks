@@ -46,11 +46,11 @@ A project satisfying Gate 1 in full enters incubation. Graduation requires that 
 | Document | Type | Description |
 |:---|:---|:---|
 | [ai-vetting-criteria.md](./ai-governance/ai-vetting-criteria.md) | **Policy** | Operational vetting criteria for AI tools submitted to the CDCF. Two evaluation gates, eight criteria. The primary policy document. |
-| [fragmented-catholic-ai-governance.md](./ai-governance/fragmented-catholic-ai-governance.md) | Research memo | Why shared AI governance standards are urgent: three dioceses building in isolation, an accelerating fragmentation curve, and what a shared canonical baseline resolves. |
-| [governance-as-code-catholic-ai.md](./ai-governance/governance-as-code-catholic-ai.md) | Research memo | Machine-enforceable deployment governance: turning policy documents into version-controlled schemas wired into deployment pipelines as hard gates. |
-| [trusted-synthetic-data-ministry-ai.md](./ai-governance/trusted-synthetic-data-ministry-ai.md) | Research memo | Synthetic data infrastructure for ministry-scale AI development across Catholic healthcare, education, and social services. |
+| [fragmented-catholic-ai-governance.md](./ai-governance/fragmented-catholic-ai-governance.md) | Research memo | What the AI rules of ten U.S. dioceses share, where they conflict, and why a shared record of tool evaluations is the missing layer. Revised December 30, 2026. |
+| [governance-as-code-catholic-ai.md](./ai-governance/governance-as-code-catholic-ai.md) | Research memo | Which diocesan AI rules software can enforce, which a record can prove, and which only a person can keep, with a small tested gate and a decision record. Revised December 30, 2026. |
+| [trusted-synthetic-data-ministry-ai.md](./ai-governance/trusted-synthetic-data-ministry-ai.md) | Research memo | What synthetic data can and cannot promise when it is made from Catholic institutions' records, with a small reproducible test and a one-page statement to ask for before accepting a file. Revised December 30, 2026. |
 
-The three research memos form an integrated argument. The fragmentation memo establishes why shared standards are urgent. The governance-as-code memo provides the deployment enforcement architecture. The trusted synthetic data memo provides the data infrastructure that allows Catholic institutions to develop AI worthy of that governance architecture.
+The three research memos form an integrated argument. The fragmentation memo shows where the AI rules of ten U.S. dioceses agree and conflict, and why dioceses need a shared record of tool evaluations. The governance-as-code memo sorts ten of those rules by what software can enforce, what a record can prove and what only a person can keep, and proposes a governance architecture to match. The trusted synthetic data memo asks when artificial records can stand in for real ones. It finds them useful for testing, training and trying out an analysis, and weakest on the rare cases ministry most needs to understand.
 
 ---
 
@@ -59,6 +59,7 @@ The three research memos form an integrated argument. The fragmentation memo est
 | Source | Issuing Body | Year |
 |:---|:---|:---|
 | *Antiqua et Nova: Note on the Relationship Between Artificial Intelligence and Human Intelligence* | Dicastery for the Doctrine of the Faith and Dicastery for Culture and Education | January 2025 |
+| *Magnifica Humanitas* (encyclical on safeguarding the human person in the time of artificial intelligence) | Pope Leo XIV | May 2026 |
 | *Joint Letter on Artificial Intelligence: Principles and Priorities* | United States Conference of Catholic Bishops | June 2025 |
 | Address on AI and Care for Our Common Home | Pope Leo XIV | December 2025 |
 | Address to the Builders AI Forum | Pope Leo XIV | November 2025 |
